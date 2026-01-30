@@ -1,0 +1,118 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+.open-sans-font {
+  font-family: 'Open Sans', sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* shered style */
+.display-flex {
+  display: flex;
+}
+
+.text-dark {
+  color: #230e3d;
+}
+
+.bg-light {
+  background-color: #1A0B2E;
+}
+
+span {
+  background-color: rgb(255, 8, 0);
+  background: linear-gradient(90deg, #00c6ff, #0072ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.btn {
+  border: none;
+  padding: 16px 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #fff;
+  border-radius: 30px;
+  background: linear-gradient(90deg, #f7e93f, #fb09b4, #9100f8);
+  cursor: pointer;
+}
+
+
+.btn1 {
+  width: 200px;
+  height: 60px;
+  border: none;
+  font-weight: bold;
+  font-size:1rem;
+  display: flex;
+  color: #fff;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+.btn2{
+  text-decoration:none;
+  color:#00FF88;
+  font-weight:700;
+  padding: 14px 22px;
+  border-radius: 999px;
+  display: flex;
+  gap:10px;
+  align-items:center;
+  border: 1px solid #00FF88;
+ cursor: pointer;
+}
+
+header{
+  background-color: #1A0B2E;
+}
+
+nav{
+  background-color:#230e3d ;
+  border: 2px solid black;
+
+}
+
+.navbar .nav-container{
+  max-width:75%;
+  height: 92px;
+  margin: 0 auto;
+
+
+
+}
+
+
+.logo {
+  font-weight: 700;
+  font-size: 2.8rem;
+}
+
+.nav-item {
+  list-style-type: none;
+  margin-right: 30px;
+}
+
+.nav-link {
+  text-decoration: none;
+  font-weight: 500;
+  color: white;
+}
+
+.navbar,
+.banner {
+  max-width: 100rem;
+  margin: 0 auto;
+}
+
+.nav-links {
+  font-size: 1.5rem;
+  color: #ffffff;
+}
