@@ -273,3 +273,80 @@ color: #FFFFFF;
 h3{
   color: #FFFFFF;
 }
+
+.chose-section{
+  background-color: #230E3D;
+  border: 2px solid transparent;
+  max-width: 100%;
+  
+  
+}
+
+.chose-section h2{
+
+  font-size: 3rem;
+  font-weight: 700;
+  text-align: center;
+  margin-top: 120px;
+  color: #FFFFFF;
+}
+.choose-container{
+  max-width: 75%;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 225px);
+  margin: 0 auto;
+  display: grid;
+  gap: 20px;
+ 
+
+}
+
+.card{
+  background-color: #471a7f;
+  padding: 20px;
+}
+
+.premium{
+  grid-row: span 2;
+  padding: 40px;
+}
+
+
+.mobile{
+  grid-column: span 2;
+  padding: 40px;
+}
+
+.global{
+  grid-column: span 2;
+  padding: 40px;
+}
+.exclusive{
+   grid-column: span 2;
+  
+   
+}
+
+.rich{
+  grid-column: span auto;
+}
+
+
+.card img{
+  width: 40px;
+  height: 40px;
+  margin-bottom: 10px;
+  
+}
+.card h3{
+  font-size: 1.5rem;
+   color: #FFFFFF;
+  margin-bottom: 16px;
+}
+
+.card p{
+  color: #FFFFFF;
+  font-size: 20px;
+  margin-bottom: 30px;
+
+}
