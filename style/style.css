@@ -211,3 +211,65 @@ justify-content: center;
   margin-bottom: 20px;
 
 }
+
+.about-section{
+background-color: #220941;
+  width: 100%;
+  height: 646px;
+
+
+}
+
+.about-prodact{
+  width: 75%;
+  margin: 0 auto;
+}
+
+.about-header{
+  font-size: 3rem;
+  font-weight: bold;
+color: #FFFFFF;
+  text-align: center;
+  
+
+}
+
+.about-prodact .about-text{
+  line-height: 30px;
+  text-align: center;
+   margin-bottom:80px ;
+   color: #FFFFFF;
+}
+
+.about-rating{
+
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  text-align: center;
+
+}
+.about-box{
+
+  width: 240px;
+  height: 94px;
+  line-height: 20px;
+}
+.box h3{
+  font-size: 3rem;
+  font-weight: bold;
+  color: #00FF88;
+}
+
+.box p{
+  font-size: 1rem;
+  color: #FFFFFF;
+}
+
+/* this is a layout card section */
+
+/* shaired color */
+
+h3{
+  color: #FFFFFF;
+}
