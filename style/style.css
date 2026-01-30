@@ -116,3 +116,98 @@ nav{
   font-size: 1.5rem;
   color: #ffffff;
 }
+
+
+.banner-container{
+  border: 1px solid transparent;
+ background-image: url(../assets/hero-bg.png); 
+ background-repeat: no-repeat;
+ background-size: cover;
+ height: 100%;
+ 
+} 
+
+
+.banner{
+border: 3px solid transparent;
+  width: min(550px, 92%);
+  height: auto;
+  margin: 100px auto 0;
+}
+
+.banner-heading{
+  position: relative;
+}
+
+.circle{
+  z-index: 5;
+  position: absolute;
+  
+  width: 350px;
+  height: 350px;
+  display: flex;
+  margin: 0px 100px 208px 100px;
+
+}
+
+.banner-heading .microphone{
+
+width: 116px;
+height: 175px;
+position: absolute;
+top: 75px;
+left:40%;
+z-index:10;
+}
+
+.button{
+  position: absolute;
+  margin: 16px 8px;
+  background-color: rgb(25, 226, 25);
+  padding: 8px;
+  width: 75px;
+  height: 38px;
+  border: none;
+  border-radius: 40px;
+  display:inline-flex;
+  text-align: center;
+  justify-content: center;
+  font-size: 20px;
+  font-weight: bold;
+  gap: 10px;
+  
+}
+.banner-heading .button {
+ 
+  left: 70%;
+  top: 20px;
+  z-index: 15;
+  color: black;
+}
+
+.banner-text{
+  width: 550px;
+  height: 200px;
+  margin:330px 0 25px;
+  
+ 
+
+}
+
+.banner-text h1{
+  font-size: 60px;
+font-weight: bolder;
+color: #FFFFFF;
+display: flex;
+text-align: center;
+justify-content: center;
+
+}
+
+.banner-text p{
+  font-size: 20px;
+  color: #FFFFFF;
+  display: flex;
+  margin-bottom: 20px;
+
+}
